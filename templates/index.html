@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2 class="text-center mb-4">Welcome 👋</h2>
+
+<div class="row text-center g-4">
+
+    <!-- Register -->
+    <div class="col-md-4">
+        <div class="card shadow p-4">
+            <h4>Register Face</h4>
+            <a href="/register" class="btn btn-primary mt-3">Register</a>
+        </div>
+    </div>
+
+ 
+
+    <!-- Recognize -->
+    <div class="col-md-4">
+        <div class="card shadow p-4">
+            <h4>Recognize Face</h4>
+            <a href="/recognize" class="btn btn-danger mt-3">Recognize</a>
+        </div>
+    </div>
+
+    <!-- 🔥 View Activity (NEW CARD) -->
+    <div class="col-md-4 mt-4">
+        <div class="card shadow p-4">
+            <h4>View Activity Logs</h4>
+            <a href="/activity" class="btn btn-dark mt-3">
+                View Activity
+            </a>
+        </div>
+    </div>
+
+</div>
+    <!-- 🧠 Alzheimer Chatbot -->
+    <div class="col-md-4 mt-4">
+        <div class="card shadow p-4">
+            <h4>Alzheimer Chatbot</h4>
+            <a href="{{ url_for('chatbot_page') }}" class="btn btn-success mt-3">
+                Open Chatbot
+            </a>
+        </div>
+    </div>
+
+{% endblock %}
+

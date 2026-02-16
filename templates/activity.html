@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h3 class="mb-4">📄 Activity Log</h3>
+
+{% if logs %}
+    <ul class="list-group">
+        {% for log in logs %}
+            <li class="list-group-item">
+                {{ log }}
+            </li>
+        {% endfor %}
+    </ul>
+{% else %}
+    <p>No activity recorded yet.</p>
+{% endif %}
+
+<a href="/" class="btn btn-secondary mt-3">⬅ Back to Home</a>
+
+{% endblock %}
